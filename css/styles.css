@@ -1,8 +1,14 @@
+
+/* styles comunes  e importacion de css particulares de cada seccion */
+
 @import url(index.css);
 @import url(imprimir.css);
 @import url(libreria.css);
 @import url(contacto.css);
 @import url(galeria.css);
+
+
+/* fuentes google fonts */
 
 @import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=Cookie&family=Funnel+Sans:ital,wght@0,300..800;1,300..800&display=swap');
 

@@ -68,6 +68,9 @@ button p{
  
 }
 
+
+/* responsive */
+
 @media(max-width: 1200px){
   article{
 display: flex;

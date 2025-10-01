@@ -41,12 +41,14 @@ justify-content: center;
     height: 150px;
     }
 
+
+/* responsive */
+
 @media(max-width: 630px){
     
     iframe{ width: 95vw ;
   
     }}
-
 
 
 @media(max-width: 460px){
